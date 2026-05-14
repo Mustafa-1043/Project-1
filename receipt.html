@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Submission Receipt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-container receipt-card">
+        <div class="success-icon">✓</div>
+        <div class="form-header">
+            <h2>Application Received</h2>
+            <p>Your admission details have been saved securely</p>
+        </div>
+
+        <div class="details-display">
+            <div class="detail-row">
+                <span class="detail-label">Application Status:</span>
+                <span class="status-badge">Pending Review</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Full Name:</span>
+                <span id="viewName" class="detail-value">-</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Email:</span>
+                <span id="viewEmail" class="detail-value">-</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Phone:</span>
+                <span id="viewPhone" class="detail-value">-</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Date of Birth:</span>
+                <span id="viewDob" class="detail-value">-</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Gender:</span>
+                <span id="viewGender" class="detail-value">-</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Selected Course:</span>
+                <span id="viewCourse" class="detail-value highlight-text">-</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Address:</span>
+                <span id="viewAddress" class="detail-value">-</span>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <button onclick="clearAndGoBack()" class="btn-secondary">Fill New Form</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
